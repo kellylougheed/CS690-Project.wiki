@@ -1,21 +1,22 @@
-# Scenario: A Day in the Life of Priya
-## Morning
+# CS690 Final Project: Gratitude Journal
+## Scenario: A Day in the Life of Priya
+### Morning
 Priya starts her day by sipping tea and scrolling through the news. The endless stream of negative headlines leaves her feeling overwhelmed. “I should focus on the good things in my life,” she thinks, but struggles to pinpoint anything specific. 
-## Late Morning
+### Late Morning
 At work, Priya’s colleague suggests keeping a gratitude journal. “I write down three things I’m thankful for every day,” they say. Priya nods, thinking it sounds helpful, but wonders if she can keep up with the habit.
-## Lunch
+### Lunch
 During lunch, Priya jots down a few things she’s grateful for on a napkin. Later, when she tries to recall them, the napkin is nowhere to be found. “I wish I had a single place to keep all these thoughts,” she mutters. 
-## Afternoon
+### Afternoon
 After a busy day, Priya reflects on a kind gesture from her neighbor who brought her homemade cookies. “That was so sweet of her,” Priya thinks. She wants to write it down but forgets by the time she gets home. 
-## Evening
+### Evening
 Before bed, Priya thinks about starting a journaling routine but feels daunted by the idea of keeping a physical notebook. “If I could just log a few thoughts digitally every day, I’d feel more positive,” she resolves.
 
-# Requirements
+## Requirements
 
-## Business Requirement
+### Business Requirement
 We build a software program where the user can record things they are grateful for in order to improve the user’s overall mood.
 
-## Use Cases and Functional & Non-Functional Requirements
+### Use Cases and Functional & Non-Functional Requirements
 * UC1: The user can record things they are grateful for digitally.
     * FR1: The user can select from a menu to write down what they are grateful for.
     * FR2: The user can record the date for their gratitude items.
@@ -34,9 +35,9 @@ We build a software program where the user can record things they are grateful f
     * FR9: While the user is entering gratitude items, they can at any time enter a keyword to get a random gratitude idea.
     * NFR3: The suggestions do not interrupt the flow of entering gratitude items.
 
-## Constraints
+### Constraints
 * Use dotnet version 8.
 * Produce a console project as the user interface.
 
-# Prototype
+## Prototype
 Coming soon from Excalidraw.
