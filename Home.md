@@ -18,22 +18,22 @@ We build a software program where the user can record things they are grateful f
 
 ### Use Cases and Functional & Non-Functional Requirements
 * UC1: The user can record things they are grateful for digitally.
-    * FR1: The user can select from a menu to write down what they are grateful for.
-    * FR2: The user can record the date for their gratitude items.
-    * FR3: The user can enter as many items as they would like for each day.
-    * FR4: The user’s gratitude items are recorded and saved.
-    * NFR1: The user can easily navigate to the interface where they can record their gratitude items.
+    * [FR1: The user can select from a menu to write down what they are grateful for.](https://github.com/kellylougheed/CS690-Project/issues/1)
+    * [FR2: The user can record the date for their gratitude items.](https://github.com/kellylougheed/CS690-Project/issues/2)
+    * [FR3: The user can enter as many items as they would like for each day.](https://github.com/kellylougheed/CS690-Project/issues/3)
+    * [FR4: The user’s gratitude items are recorded and saved.](https://github.com/kellylougheed/CS690-Project/issues/4)
+    * [NFR1: The user can easily navigate to the interface where they can record their gratitude items.](https://github.com/kellylougheed/CS690-Project/issues/5)
 
 * UC2: The user can revisit things they are grateful for in a single place.
-    * FR5: The user can select from a menu to see past entries in the gratitude journal.
-    * FR6: The user can select which items to see by date.
-    * FR7: When viewing items by date, the user has the option to see entries from another date.
-    * NFR2: The user is easily able to browse gratitude items without navigating a complex interface.
+    * [FR5: The user can select from a menu to see past entries in the gratitude journal.](https://github.com/kellylougheed/CS690-Project/issues/6)
+    * [FR6: The user can select which items to see by date.](https://github.com/kellylougheed/CS690-Project/issues/7)
+    * [FR7: When viewing items by date, the user has the option to see entries from another date.](https://github.com/kellylougheed/CS690-Project/issues/8)
+    * [NFR2: The user is easily able to browse gratitude items without navigating a complex interface.](https://github.com/kellylougheed/CS690-Project/issues/9)
 
 * UC3: If the user is not sure what they are grateful for, the user can get suggestions.
-    * FR8: The user can select from a menu to get some ideas before they record their gratitude items.
-    * FR9: While the user is entering gratitude items, they can at any time enter a keyword to get a random gratitude idea.
-    * NFR3: The suggestions do not interrupt the flow of entering gratitude items.
+    * [FR8: The user can select from a menu to get some ideas before they record their gratitude items.](https://github.com/kellylougheed/CS690-Project/issues/10)
+    * [FR9: While the user is entering gratitude items, they can at any time enter a keyword to get a random gratitude idea.](https://github.com/kellylougheed/CS690-Project/issues/11)
+    * [NFR3: The suggestions do not interrupt the flow of entering gratitude items.](https://github.com/kellylougheed/CS690-Project/issues/12)
 
 ### Constraints
 * Use dotnet version 8.
