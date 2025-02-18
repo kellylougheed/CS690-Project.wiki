@@ -23,6 +23,7 @@ We build a software program where the user can record things they are grateful f
     * [FR3: The user can enter as many items as they would like for each day.](https://github.com/kellylougheed/CS690-Project/issues/3)
     * [FR4: The user’s gratitude items are recorded and saved.](https://github.com/kellylougheed/CS690-Project/issues/4)
     * [NFR1: The user can easily navigate to the interface where they can record their gratitude items.](https://github.com/kellylougheed/CS690-Project/issues/5)
+    * [NFR4: The volume of data entries does not noticeably decrease performance.](https://github.com/kellylougheed/CS690-Project/issues/13)
 
 * UC2: The user can revisit things they are grateful for in a single place.
     * [FR5: The user can select from a menu to see past entries in the gratitude journal.](https://github.com/kellylougheed/CS690-Project/issues/6)
