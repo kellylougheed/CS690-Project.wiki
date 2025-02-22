@@ -4,7 +4,7 @@ UC1: The user can record things they are grateful for digitally.
 
 UC2: The user can revisit things they are grateful for in a single place.
 
-<img width="424" alt="Screenshot 2025-02-22 at 12 53 26 PM" src="https://github.com/user-attachments/assets/41312603-e368-40a1-b8fb-ba0c55a16dc3" />
+<img width="414" alt="Screenshot 2025-02-22 at 12 57 55 PM" src="https://github.com/user-attachments/assets/26241f6d-5333-4058-81ac-d9f59204e4ad" />
 
 UC3: If the user is not sure what they are grateful for, the user can get suggestions.
 
