@@ -13,8 +13,6 @@ VIEW
     * The user can either type another date or return to main the menu
 
 IDEAS
-* Show several ideas
-* User can type a number of the number of random ideas they want to be shown
 * Loop
-    * User is shown a number of random ideas
-    * User can type in a new number or “done” to return to main menu
+    * User is shown a random idea
+    * User can type in a prompt for another idea or “done” to return to main menu
