@@ -41,4 +41,4 @@ Follow the steps in the [deployment document](https://github.com/kellylougheed/C
 
 <img width="260" alt="Screenshot 2025-02-22 at 12 20 33 PM" src="https://github.com/user-attachments/assets/4c65396a-90d4-4487-a13f-39b19f512828" />
 
-To exit the program, select "Quit Program."
+## To exit the program, select "Quit Program."
