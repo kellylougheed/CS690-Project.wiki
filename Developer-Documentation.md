@@ -29,7 +29,8 @@ This repo does not allow direct commits to the main branch. Therefore, if you wi
 
 * On the command line, change directory into the solution folder with the command `cd GratitudeJournal`
 * Run the command `dotnet publish`
-* Add an `idea-database.txt` file into the 
+* Change directory with `cd Journal/bin/Debug/net8.0/`
+* Add an `idea-database.txt` file with `touch idea-database.txt` and paste in [a few ideas](https://github.com/kellylougheed/CS690-Project/blob/main/GratitudeJournal/Journal/idea-database.txt)
 * Zip up all the files with `zip -r GratitudeJournal.zip *`
 * Create a new release in GitHub with a new version number and notes about the changes, and include your new zip file
 
