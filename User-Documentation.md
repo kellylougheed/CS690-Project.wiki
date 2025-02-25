@@ -39,6 +39,6 @@ Follow the steps in the [deployment document](https://github.com/kellylougheed/C
 
 * You will receive one random idea and may either receive more, or exit.
 
-<img width="260" alt="Screenshot 2025-02-22 at 12 20 33 PM" src="https://github.com/user-attachments/assets/4c65396a-90d4-4487-a13f-39b19f512828" />
+<img width="186" alt="Screenshot 2025-02-24 at 7 00 07 PM" src="https://github.com/user-attachments/assets/45a2d5ee-6904-4e38-a4fb-24a7a0005e4f" />
 
 ## To exit the program, select "Quit Program."
