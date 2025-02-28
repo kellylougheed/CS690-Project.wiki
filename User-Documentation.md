@@ -9,6 +9,8 @@ Follow the steps in the [deployment document](https://github.com/kellylougheed/C
 
 <img width="260" alt="Screenshot 2025-02-22 at 12 20 33 PM" src="https://github.com/user-attachments/assets/93ccd550-097a-41ae-a1d2-70f9bd2f2140" />
 
+Select an item by navigating through the list with the up and down arrow keys, and then pressing "Enter" when the desired option is highlighted.
+
 ## To add an entry, select "Add Entry."
 * You will be prompted to type something you are grateful for.
 * After each item entered, you may either add another item, get a random idea, or save and exit.
